@@ -2,6 +2,12 @@
 
 All notable changes to the Bosch eBike app for Homey Pro.
 
+## [1.1.5] — 2026-12
+
+### Fixed
+- Fixed an issue where the battery percentage, charging status and remaining energy were overwritten by empty values from the live state-of-charge API endpoint.
+- Fixed a calculation bug for remaining energy.
+
 ## [1.1.4] — 2026-09
 
 ### Changed

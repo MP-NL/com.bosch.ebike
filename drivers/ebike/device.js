@@ -532,7 +532,10 @@ class EBikeDevice extends Homey.Device {
         '\n\n=== PARSED PROFILE ===\n' + JSON.stringify(prof, null, 2);
       await this.homey.app.saveDebugLog(debugData);
 
-      const merged = { ...prof, ...soc };
+      const merged = { ...prof };
+      for (const [k, v] of Object.entries(soc)) {
+        if (v !== null && v !== undefined) merged[k] = v;
+      }
       const prevOdometer = this.getCapabilityValue(CAP.ODOMETER);
       await this._applyStatus(merged);
       await this._applyProfile(prof);

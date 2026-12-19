@@ -23,7 +23,7 @@
   "1.1.3": {
     "en": "Location widget shows when the bike was last seen with a health light per bike"
   },
-  "1.1.4": {
+  "1.1.5": {
     "en": "Removed the Homey API permission - widget device selection now resolves app-side"
   }
 }
